@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+logs/
+SLM/live_llm_chat_settings.json
+SLM/viewer_memory.json*
+SLM/tts_standalone/artifacts/
+*.wav
+*.ogg
+*.mp3
+*.pth
+*.index
+*.safetensors
+*.task
